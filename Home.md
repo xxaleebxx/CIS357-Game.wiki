@@ -1,6 +1,5 @@
 # Welcome to the Maze Tilt Game wiki!
 
+The following videos will walk you through how to implement Android motion sensors through a demo app.
 
-## Overview and Getting Started
 
-[![Overview and Getting Started](https://img.youtube.com/vi/mkIPkxpn-F0/0.jpg)](https://youtu.be/mkIPkxpn-F0)
